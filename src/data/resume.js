@@ -1,5 +1,6 @@
 const resume = {
   name: 'Tushar Sharma',
+  title: 'Software Engineer | Python Backend Development',
   contact: {
     email: 'tusharai741@gmail.com',
     phone: '+91-6393405919',
@@ -7,7 +8,7 @@ const resume = {
     linkedin: 'https://www.linkedin.com/in/tushar-sharma-ghfy'
   },
   summary:
-    'Aspiring Software Engineer and B.Tech student specializing in Artificial Intelligence & Machine Learning, with a solid foundation in Data Structures & Algorithms and backend web development. Demonstrated consistent problem-solving ability with 150+ coding problems solved across platforms. Passionate about writing clean, efficient code and building scalable applications. Eager to contribute technical skills and a growth mindset to a dynamic engineering team through a Software Development Internship.',
+    'B.Tech student graduating in 2027 with experience building REST APIs in Python and Django. Built WatchMate, a movie review API with token authentication and role-based permissions. Solved 170+ coding problems on LeetCode and GeeksforGeeks. Completed a frontend development internship at Sai Parenterals in 2026, building reusable React components and collaborating through Git and GitHub.',
   education: {
     college: {
       name: 'Galgotias College of Engineering & Technology',
@@ -17,23 +18,33 @@ const resume = {
     },
     school: {
       name: 'Kendriya Vidyalaya, Mau',
-      details: 'Class XII – CBSE Technical Skills 84.4%'
+      details: 'Class XII – CBSE | 2023 | 84.4%'
     }
   },
-  skills: ['Python', 'HTML', 'CSS', 'JavaScript', 'Django', 'Git', 'GitHub', 'Data Structures & Algorithms', 'OOP', 'Django ORM', 'REST'],
+  skills: ['Python', 'SQL', 'JavaScript', 'Django', 'Django REST Framework', 'Django ORM', 'REST APIs', 'SQLite', 'Git', 'GitHub', 'Postman', 'VS Code', 'Data Structures & Algorithms', 'Object-Oriented Programming', 'Database Management'],
+  experience: [
+    {
+      company: 'Sai Parenterals',
+      role: 'Frontend Developer Intern',
+      years: '2026',
+      responsibilities: [
+        'Built reusable React components with shadcn/ui and Tailwind CSS for a web application developed with Vite.',
+        'Used Git and GitHub to coordinate frontend changes with teammates.'
+      ],
+      stack: 'React, shadcn/ui, Tailwind CSS, Vite, Git, GitHub'
+    }
+  ],
   achievements: [
-    'Solved 120+ DSA problems on LeetCode covering arrays, strings, linked lists, trees, and dynamic programming',
-    'Solved 50+ problems on GeeksforGeeks strengthening core algorithmic thinking',
-    'Earned 2⋆ Problem Solving and 3⋆ Python badges on HackerRank',
-    'Consistently practiced 150+ coding problems across multiple platforms'
+    'Solved 120+ problems on LeetCode and 50+ on GeeksforGeeks (170+ total), covering arrays, linked lists, trees and dynamic programming.',
+    'Earned 3 stars in Python and 2 stars in Problem Solving on HackerRank.'
   ],
   projects: [
     {
-      title: 'Watchlist',
+      title: 'WatchMate',
       description:
-        'Developing a Django-based full-stack platform to manage, organize, and track personal watch collections. Designing database models, building dynamic views, and creating responsive frontend templates.',
-      stack: 'Django, HTML, CSS, JavaScript, PostgreSQL',
-      url: ''
+        'Built REST endpoints for watchlists, streaming platforms and reviews using Django REST Framework. Used serializers to validate requests and return JSON responses, and modeled relationships between users, reviews, watchlists and streaming platforms with Django ORM and SQLite. Implemented token authentication, admin-only watchlist changes and user-specific review editing and deletion. Added search, filtering, sorting and pagination.',
+      stack: 'Python, Django REST Framework, SQLite',
+      url: 'https://github.com/Tushar-741/watchmate'
     }
   ],
   codingProfiles: {
@@ -44,3 +55,4 @@ const resume = {
 }
 
 export default resume
+
